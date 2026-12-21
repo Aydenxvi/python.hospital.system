@@ -1,12 +1,10 @@
 class Doctor:
-    """Класс для представления информации о враче."""
     def __init__(self, name: str, specialty: str):
         self.name = name
         self.specialty = specialty
 
 
 class Patient:
-    """Класс для представления информации о пациенте."""
     def __init__(self, name: str, passport: str, age: int, phone: str):
         self.name = name
         self.passport = passport
@@ -16,7 +14,6 @@ class Patient:
 
 
 def get_safe_int(prompt: str, min_val: int = None, max_val: int = None) -> int:
-    """Вспомогательная функция для безопасного ввода целых чисел."""
     while True:
         try:
             val = int(input(prompt))
